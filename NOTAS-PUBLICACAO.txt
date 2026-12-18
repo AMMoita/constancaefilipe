@@ -1,0 +1,29 @@
+CONSTANÇA E FILIPE — 11.09.2027
+
+O site mantém a estrutura e os componentes do template fornecido.
+Abrir index.html (ou servir a pasta através de um servidor HTTP local).
+A página comingsoon/index.html continua disponível separadamente.
+
+ANTES DE PUBLICAR
+1. Em assets/js/form.js, preencher FORM_ENDPOINT com o URL do Google Apps Script
+   responsável por receber os dados. O endpoint do original era um placeholder.
+   Depois de configurar e testar a receção real, atualizar/remover a nota de indisponibilidade
+   em pages/confirmacoes.html. O payload conserva a estrutura original, incluindo
+   adultosDetalhes e criancasDetalhes com restricoesAlimentares (campo livre).
+2. Preencher os números dos dois noivos em pages/confirmacoes.html e pages/alojamento.html;
+   inserir o contacto do serviço de condutores em pages/alojamento.html.
+3. Confirmar os exemplos concretos dos presentes para a casa, se os noivos quiserem indicá-los.
+4. Quando o domínio estiver decidido, configurar os URLs absolutos para as imagens OG/Twitter,
+   canonical, og:url e (se aplicável) os mesmos metadados da página comingsoon.
+   Foram retiradas as referências ao domínio de demonstração original.
+5. A imagem Cores casamento.jpeg não constava dos anexos. A paleta de verde seco foi
+   escolhida a partir da faixa de chita e das indicações fornecidas.
+6. O horário de fim da festa não foi fornecido. O ficheiro ICS e Google Calendar
+   reservam das 15h às 22h30 (início da festa) e indicam que o fim está por definir.
+7. Os nomes de alojamentos e os tempos a pé seguem os dados fornecidos. As ligações
+   de mapas são pesquisas por nome/localidade, sem verificação externa de resultados.
+
+VERIFICAÇÃO
+Foram verificados caminhos locais, conteúdo das páginas e sintaxe JavaScript.
+A execução visual/interativa em navegador não pôde ser concluída neste ambiente,
+que bloqueia a navegação local. Não foi testado o envio de dados ao Google Apps Script.
